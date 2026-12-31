@@ -1,0 +1,11 @@
+name: SimpleFactions
+version: '1.0'
+main: me.factions.SimpleFactions
+commands:
+  f:
+    description: Faction commands
+    aliases: [faction, factions]
+  promote:
+    description: Promote a faction member
+  demote:
+    description: Demote a faction member

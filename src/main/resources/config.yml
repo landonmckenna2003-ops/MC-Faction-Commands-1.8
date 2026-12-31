@@ -1,0 +1,5 @@
+power-per-member: 20   # 1 power = 1 chunk
+max-claim-radius: 10
+max-name-length: 16
+no-claim-worlds: [world_nether, world_the_end]
+default-chest-rank: mod
